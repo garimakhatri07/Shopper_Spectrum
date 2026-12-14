@@ -54,8 +54,8 @@ The dataset includes information such as:
 
 ### Dataset Download Links
 
-- **Original Dataset:**[[Insert Google Drive link for online_retail.csv](https://drive.google.com/file/d/1FrPdIwzEfeD9H5V4ddn1cglB12ce_J7Q/view?usp=sharing)]
-- **Cleaned Dataset:** [[Insert Google Drive link for online_retail_cleaned.csv](https://drive.google.com/file/d/1oaXsYiSbH0umNFIDOAO_u-GFEALGi2hw/view?usp=sharing)]
+- **Original Dataset:**[[online_retail.csv](https://drive.google.com/file/d/1FrPdIwzEfeD9H5V4ddn1cglB12ce_J7Q/view?usp=sharing)]
+- **Cleaned Dataset:** [[online_retail_cleaned.csv](https://drive.google.com/file/d/1oaXsYiSbH0umNFIDOAO_u-GFEALGi2hw/view?usp=sharing)]
 
 Download both files and place them in the same folder as `app.py` before running the dashboard.
 
